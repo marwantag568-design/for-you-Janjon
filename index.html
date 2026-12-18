@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#171c0e">
+<title>19/12/2026 ♥</title>
+<!-- معاينة الرابط (واتساب / إنستجرام): غيّر USERNAME و REPO بعد ما تنشر الموقع على GitHub Pages -->
+<meta name="description" content="في حاجة مستنياكي ♥">
+<meta property="og:type" content="website">
+<meta property="og:title" content="19/12/2026 ♥">
+<meta property="og:description" content="في حاجة مستنياكي ♥">
+<meta property="og:url" content="https://USERNAME.github.io/REPO/">
+<meta property="og:image" content="https://USERNAME.github.io/REPO/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23d8b45e' d='M12 21s-8-5.3-8-11a4.5 4.5 0 0 1 8-2.6A4.5 4.5 0 0 1 20 10c0 5.7-8 11-8 11z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital@0;1&family=Reem+Kufi:wght@400;600&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#171c0e;--ol:#6f7f31;--sage:#aebb7e;--cream:#f4eddc;--gold:#d8b45e;--gold2:#f2d792;--mut:#c9cfae}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%;background:var(--bg);color:var(--cream);font-family:Amiri,serif;overflow:hidden;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.en{direction:ltr;font-family:"Cormorant Garamond",serif;font-style:italic}
+
+/* خلفية متحركة */
+#bg{position:fixed;inset:0;z-index:0;background:linear-gradient(160deg,#1e2612,#0f130a);overflow:hidden}
+#bg i{position:absolute;width:70vmax;height:70vmax;border-radius:50%;background:radial-gradient(circle,#6f7f3170,transparent 65%);will-change:transform}
+#bg i:nth-child(1){left:-25vmax;top:-20vmax;animation:dr1 24s ease-in-out infinite alternate}
+#bg i:nth-child(2){right:-30vmax;bottom:-25vmax;background:radial-gradient(circle,#d8b45e30,transparent 65%);animation:dr2 30s ease-in-out infinite alternate}
+#bg i:nth-child(3){left:5vmax;top:38vh;width:50vmax;height:50vmax;background:radial-gradient(circle,#8a9a4a40,transparent 65%);animation:dr2 36s ease-in-out infinite alternate-reverse}
+@keyframes dr1{to{transform:translate3d(18vmax,14vmax,0) scale(1.15)}}@keyframes dr2{to{transform:translate3d(-16vmax,-12vmax,0) scale(1.2)}}
+
+/* ---------- الصفحة 1: القلب الذهبي ---------- */
+#cover{position:fixed;inset:0;z-index:20;display:grid;place-items:center;align-content:center;gap:34px;background:radial-gradient(ellipse at 50% 42%,#3b4720,#171c0e 72%);transition:opacity 1.1s;overflow:hidden}
+#cover.gone{opacity:0;pointer-events:none}
+.kicker{font:600 15px "Cormorant Garamond";letter-spacing:.5em;color:var(--gold);direction:ltr;padding-left:.5em}
+#seal{position:relative;width:150px;height:150px;border-radius:50%;animation:beat 1.8s ease-in-out infinite;filter:drop-shadow(0 12px 22px #000a) drop-shadow(0 0 26px #d8b45e50);will-change:transform}
+#seal::before{content:"";position:absolute;inset:-18px;border-radius:50%;border:1.5px solid #d8b45e99;animation:ring 1.8s ease-out infinite}
+@keyframes beat{50%{transform:scale(1.07)}}@keyframes ring{from{transform:scale(.8);opacity:1}to{transform:scale(1.55);opacity:0}}
+#hint{font:italic 18px "Cormorant Garamond";color:var(--mut);animation:blink 2.4s ease-in-out infinite}
+@keyframes blink{50%{opacity:.3}}
+.boom #seal{animation:none;transform:scale(1.7);opacity:0;transition:transform .5s ease-in,opacity .5s .05s}
+.boom #seal::before{border-width:3px;animation:flash 1s ease-out forwards}
+@keyframes flash{from{transform:scale(.8);opacity:1}to{transform:scale(8);opacity:0}}
+.boom .kicker,.boom #hint{opacity:0;animation:none;transition:opacity .4s}
+.bh{position:absolute;font-style:normal;pointer-events:none;text-shadow:0 0 12px #d8b45e99;will-change:transform,opacity;z-index:2}
+#honey{position:absolute;inset:0;display:grid;place-content:center;text-align:center;padding:0 30px;opacity:0;transform:translateY(14px) scale(.98);transition:opacity 1.3s,transform 1.3s cubic-bezier(.2,.8,.2,1);pointer-events:none}
+#honey.show{opacity:1;transform:none}
+#honey b{font:400 40px/1.3 "Reem Kufi";color:var(--gold2)}
+#honey span{display:block;font-size:20px;line-height:1.75;margin-top:14px}
+#honey .en{font-size:17px;color:var(--mut);margin-top:10px;line-height:1.4}
+
+/* ---------- القصة ---------- */
+#story{position:fixed;inset:0;z-index:1;overflow-y:auto;scroll-snap-type:y mandatory;visibility:hidden;scrollbar-width:none;scroll-behavior:smooth}
+#story::-webkit-scrollbar{display:none}#story.show{visibility:visible}
+.pg{min-height:100dvh;scroll-snap-align:start;display:grid;place-items:center;padding:64px 20px 44px}
+#count,#snd{position:fixed;top:max(14px,env(safe-area-inset-top));z-index:10;background:#f4eddc1c;border:1px solid #d8b45e44;color:var(--cream)}
+#count{right:14px;border-radius:14px;padding:3px 13px;font:600 15px "Cormorant Garamond";direction:ltr}
+#snd{left:14px;width:34px;height:34px;border-radius:50%;font-size:16px}
+
+/* ---------- 2: الرسالة ---------- */
+.card{width:min(92vw,400px);padding:24px 22px 20px;border-radius:26px;text-align:center;background:linear-gradient(160deg,#f4eddc17,#f4eddc08);border:1px solid #d8b45e47;box-shadow:0 26px 60px #0008,inset 0 1px 0 #ffffff20}
+.card h2{font:400 28px/1.4 "Reem Kufi";color:var(--gold2)}
+.card h3{font:600 14px "Cormorant Garamond";letter-spacing:.4em;color:var(--sage);margin-top:4px;direction:ltr}
+.orn{display:flex;align-items:center;gap:12px;margin:14px 0 4px;color:var(--gold);font-size:14px}
+.orn::before,.orn::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,#d8b45e99)}.orn::after{transform:scaleX(-1)}
+.card p{font-size:15.5px;line-height:1.6;margin-top:7px}
+.card p.en{font-size:13px;line-height:1.28;color:var(--mut);margin-top:3px;text-align:center}
+
+/* ---------- 3: الصور ---------- */
+.col{width:min(92vw,400px)}
+.hd{text-align:center;margin-bottom:18px}.hd .en{display:block;font-size:26px;color:var(--gold2);font-style:italic}.hd b{font:400 17px "Reem Kufi";color:var(--sage);letter-spacing:.04em}
+.rows{display:grid;gap:16px}
+.row{display:flex;align-items:center;gap:14px}.row:nth-child(even){flex-direction:row-reverse}
+.ph{width:36%;aspect-ratio:3/4;flex:none;border-radius:18px;position:relative;overflow:hidden;background:linear-gradient(145deg,#3b4720,#1c2311);border:1px solid #d8b45e66;box-shadow:0 16px 32px #0009;cursor:zoom-in;display:grid;place-items:center;font-size:30px;color:#d8b45e88}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cap{flex:1;padding:13px 14px;border-radius:16px;background:#f4eddc0d;border:1px solid #f4eddc17}
+.cap b{display:block;font:400 18px "Reem Kufi";color:var(--gold2);margin-bottom:3px}
+.cap p{font-size:14.5px;line-height:1.6}.cap p.en{font-size:12.5px;color:var(--mut);margin-top:3px;line-height:1.3}
+
+/* ---------- 4: الأغنية ---------- */
+.song{width:min(88vw,360px);padding:20px 20px 22px;border-radius:28px;text-align:center;background:linear-gradient(160deg,#f4eddc17,#f4eddc08);border:1px solid #d8b45e47;box-shadow:0 26px 60px #0008,inset 0 1px 0 #ffffff20}
+.song small{font:600 11px "Cormorant Garamond";letter-spacing:.35em;color:var(--gold);direction:ltr;display:block;margin-bottom:12px}
+.cov{aspect-ratio:1;border-radius:20px;background:linear-gradient(135deg,#4c5a26,#1c2311);display:grid;place-items:center;font-size:64px;color:#d8b45e99;position:relative;overflow:hidden;box-shadow:0 14px 30px #0008}
+.cov img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.song h4{font:600 25px "Cormorant Garamond";margin-top:16px;direction:ltr}.song p{font-size:15px;color:var(--mut);direction:ltr}
+.ctl{display:flex;align-items:center;gap:12px;margin-top:14px;direction:ltr}
+#pp{width:46px;height:46px;border-radius:50%;background:linear-gradient(145deg,var(--gold2),var(--gold));color:#2a3317;font-size:16px;flex:none;box-shadow:0 6px 16px #0006}
+#bar{flex:1;accent-color:var(--gold)}#tm{font:15px "Cormorant Garamond";width:38px}
+.eq{display:flex;gap:4px;justify-content:center;align-items:flex-end;height:16px;margin-top:10px}.eq b{width:3px;height:16px;background:var(--gold);transform:scaleY(.2);transform-origin:bottom;border-radius:2px}
+.song.play .eq b{animation:eq .9s ease-in-out infinite}.song.play .eq b:nth-child(2){animation-delay:-.3s}.song.play .eq b:nth-child(3){animation-delay:-.6s}.song.play .eq b:nth-child(4){animation-delay:-.15s}
+@keyframes eq{50%{transform:scaleY(1)}}.song.play .cov{animation:pg 1.3s ease-in-out infinite}@keyframes pg{50%{transform:scale(1.025)}}
+
+/* ---------- ظهور ناعم (transform/opacity فقط) ---------- */
+.card,.song,.hd,.row{transition:transform 1.1s cubic-bezier(.2,.8,.2,1),opacity .9s}
+.pg:not(.in) .card,.pg:not(.in) .song{opacity:0;transform:translateY(40px) scale(.97)}
+.pg:not(.in) .hd{opacity:0;transform:translateY(-16px)}
+.row{transition-delay:calc(.25s + var(--i)*.22s)}.pg:not(.in) .row{opacity:0;transform:translateY(34px)}
+.card p{transition:opacity .8s calc(.7s + var(--i)*.4s + var(--e,0s)),transform .8s calc(.7s + var(--i)*.4s + var(--e,0s))}.card p.en{--e:.18s}
+.pg:not(.in) .card p{opacity:0;transform:translateY(12px)}
+#fx{position:fixed;inset:0;z-index:5;pointer-events:none;overflow:hidden;opacity:0;transition:opacity 2s}#fx.on{opacity:1}
+#fx i{position:absolute;bottom:-30px;font-style:normal;color:var(--gold);opacity:0;animation:rise linear infinite;will-change:transform,opacity}
+@keyframes rise{0%{transform:translate3d(0,0,0) scale(.6);opacity:0}15%{opacity:.35}100%{transform:translate3d(var(--x),-110vh,0) scale(1.1);opacity:0}}
+.card,.song,.row,.hd,.cov,.eq b{will-change:transform,opacity}
+
+#lb{position:fixed;inset:0;z-index:40;background:#000d;display:none;place-items:center}#lb.on{display:grid}#lb img{max-width:92vw;max-height:88dvh;border-radius:12px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition-duration:.01s!important}}
+</style>
+</head>
+<body>
+<div id="bg"><i></i><i></i><i></i></div>
+
+<section id="cover">
+  <div class="kicker">19/12/2026</div>
+  <button id="seal" aria-label="اضغط على القلب"></button>
+  <div id="hint">اضغط على القلب · Tap the heart</div>
+  <div id="honey"><b id="hb"></b><span id="ha"></span><span class="en" id="he"></span></div>
+</section>
+
+<div id="fx"></div>
+<div id="count">1 of 4</div>
+<button id="snd" aria-label="الصوت">♪</button>
+<main id="story"></main>
+<div id="lb"><img alt=""></div>
+<audio id="au" loop preload="auto"></audio>
+
+<script>
+/* ================= كل اللي تعدله هنا =================
+ ارفع الملفات دي جنب index.html مباشرة (من غير فولدرات):
+ song.mp3 (الأغنية) · cover.jpg (غلاف الأغنية) · 1.jpg 2.jpg 3.jpg (الصور التلاتة)
+ og.jpg (صورة معاينة الرابط 1200x630)
+ الصور: jpg / jpeg / png / webp  ·  الصوت: mp3 / m4a / ogg / wav */
+const C={
+ name:"چنچونه",
+ title:{ar:"أنا جنبك",en:"19/12/2026"},
+ honey:{t:"ضحكتك عسل",ar:"وأغلى حاجة عندي. حافظي عليها دايمًا، علشاني.",en:"Your smile is honey, the sweetest thing I know. Promise me you'll always keep it."},
+ letter:[
+  {ar:"أنا عارف إن الأيام دي تقيلة عليكي يا چنى، وإنك حاسة بضيق، وعارف إن الكلام مش دايمًا بيشيل التعب. بس عاوزك تعرفي إنك مش لوحدك، وإني معاكي في كل لحظة.",
+   en:"I know these days feel heavy, Jenny, and you're feeling stifled. Words can't always lift the weight, but you are never alone. I'm right here with you."},
+  {ar:"خدي نفس عميق وسيبي كل حاجة مضايقاكي. مفيش حاجة بتفضل زي ما هي، والضيق ده هيعدي زي ما عدّى اللي قبله، وإنتي أقوى بكتير مما بتتخيلي.",
+   en:"Take a deep breath and let it all go. Nothing stays the same forever. This will pass like every hard day before it, and you are far stronger than you think."},
+  {ar:"ولو محتاجة تحكي يا چنى يا حبيبتي، أنا سامعك. ولو محتاجة تسكتي، أنا جنبك. وفكري دايمًا إني بحبك أوي، وإن ضحكتك عسل أوي، فحافظي عليها.",
+   en:"If you need to talk, my Jenny, I'm listening. If you need silence, I'm beside you. Always remember that I love you so much, and that your smile is pure honey, so keep it."}
+ ],
+ favorite:"المفضلة عندي",
+ photos:["1","2","3"],
+ cap:[
+  {t:"عيونك",ar:"عيونك فيها هدوء الدنيا كلها، ولما بتبصي فيها بنسى أي تعب.",en:"Your eyes hold all the calm in the world. One look and every worry fades."},
+  {t:"ابتسامتك",ar:"ابتسامتك بتنوّر أي مكان، وبتخلي يومي أحلى من غير ما تقولي كلمة.",en:"Your smile lights up any room and makes my day without a single word."},
+  {t:"إنتي",ar:"كل صورة ليكي بتفكرني إنك أجمل حاجة حصلت في أيامي.",en:"Every photo of you reminds me that you're the best thing in my days."}
+ ],
+ song:{file:"song",title:"Ana Dahrek",artist:"Bahaa Sultan",cover:"cover"}
+};
+/* ===================================================== */
+const $=s=>document.querySelector(s),story=$("#story"),au=$("#au");
+function goldSeal(){let d="";for(let i=0;i<90;i++){const a=i/90*6.2832,r=43+2.6*Math.sin(a*7+1)+1.6*Math.sin(a*13)+.9*Math.sin(a*3);d+=(i?"L":"M")+(50+r*Math.cos(a)).toFixed(1)+" "+(50+r*Math.sin(a)).toFixed(1)}d+="Z";
+const h="M50 71C33 59 27 49 31 40C35 32 46 33 50 41C54 33 65 32 69 40C73 49 67 59 50 71Z",t="translate(50 51.5) scale(.68) translate(-50 -51.5)";
+return `<svg viewBox="0 0 100 100"><defs><radialGradient id="gw" cx="35%" cy="28%" r="80%"><stop offset="0" stop-color="#f8e3a0"/><stop offset=".45" stop-color="#d4a94a"/><stop offset="1" stop-color="#94681f"/></radialGradient></defs>
+<path d="${d}" fill="url(#gw)"/><path d="${d}" fill="none" stroke="#fff6c8" stroke-opacity=".55" transform="translate(-.6 -.6)"/>
+<circle cx="50" cy="50" r="33" fill="#d9b152" stroke="#8a5f17" stroke-opacity=".55" stroke-width="1.8"/><circle cx="50" cy="50" r="34.5" fill="none" stroke="#fff3b8" stroke-opacity=".6"/>
+<g transform="rotate(-5 50 50)" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="${h}" stroke="#fff0b0" stroke-opacity=".7" stroke-width="3.4" transform="translate(.7 .9)"/><path d="${h}" stroke="#7a5214" stroke-width="2.6"/>
+<path d="${h}" transform="${t} translate(.5 .6)" stroke="#fff0b0" stroke-opacity=".6" stroke-width="3.2"/><path d="${h}" transform="${t}" stroke="#7a5214" stroke-width="2.5"/></g></svg>`}
+$("#seal").innerHTML=goldSeal();
+$("#hb").textContent=C.honey.t;$("#ha").textContent=C.honey.ar;$("#he").textContent=C.honey.en;
+
+/* بناء الصفحات */
+const L=C.letter.map((l,i)=>`<p style="--i:${i}">${l.ar}</p><p class="en" style="--i:${i}">${l.en}</p>`).join("");
+const rows=C.photos.map((p,i)=>`<div class="row" style="--i:${i}"><div class="ph" data-i="${i}">♥<img data-b="${p}" alt=""></div><div class="cap"><b>${C.cap[i].t}</b><p>${C.cap[i].ar}</p><p class="en">${C.cap[i].en}</p></div></div>`).join("");
+story.innerHTML=`
+<section class="pg"><div class="card"><h2>${C.title.ar}<br>يا ${C.name}</h2><h3>${C.title.en}</h3><div class="orn">♥</div>${L}</div></section>
+<section class="pg"><div class="col"><div class="hd"><span class="en">Favorite person</span><b>${C.favorite}</b></div><div class="rows">${rows}</div></div></section>
+<section class="pg"><div class="song"><small>NOW PLAYING</small>
+ <div class="cov">♥<img data-b="${C.song.cover}" alt=""></div>
+ <h4>${C.song.title}</h4><p>${C.song.artist}</p><div class="eq"><b></b><b></b><b></b><b></b></div>
+ <div class="ctl"><button id="pp" aria-label="تشغيل">▶</button><input id="bar" type="range" min="0" max="100" value="0"><span id="tm">0:00</span></div></div></section>`;
+
+/* تحميل الصور بأي امتداد + الصوت */
+const EX=["jpg","jpeg","png","webp","JPG","PNG"];
+document.querySelectorAll("img[data-b]").forEach(im=>{let i=0;const b=im.dataset.b;im.onerror=()=>{++i<EX.length?im.src=b+"."+EX[i]:im.remove()};im.src=b+"."+EX[0]});
+const AX=["mp3","m4a","ogg","wav"];let ai=0;au.onerror=()=>{if(++ai<AX.length)au.src=C.song.file+"."+AX[ai]};au.src=C.song.file+".mp3";
+
+/* القلب الذهبي ينفجر */
+function burst(){const r=$("#seal").getBoundingClientRect(),cx=r.left+r.width/2,cy=r.top+r.height/2,f=document.createDocumentFragment(),R=Math.random;
+ for(let i=0;i<64;i++){const e=document.createElement("i");e.className="bh";e.textContent="♥";const a=R()*6.283,d=90+R()*Math.min(innerWidth,innerHeight)*.55;
+  e.style.cssText=`left:${cx}px;top:${cy}px;font-size:${(12+R()*26).toFixed(0)}px;color:${R()<.5?"#f2d792":"#d8b45e"}`;f.appendChild(e);
+  e.animate([{transform:"translate(-50%,-50%) scale(.2)",opacity:1},
+   {transform:`translate(calc(-50% + ${Math.cos(a)*d}px),calc(-50% + ${Math.sin(a)*d}px)) scale(1) rotate(${(R()-.5)*160}deg)`,opacity:1,offset:.65},
+   {transform:`translate(calc(-50% + ${Math.cos(a)*d*1.15}px),calc(-50% + ${Math.sin(a)*d+140}px)) scale(.7)`,opacity:0}],
+   {duration:1500+R()*1300,easing:"cubic-bezier(.15,.7,.25,1)",delay:R()*120,fill:"forwards"})}
+ $("#cover").appendChild(f)}
+let opened=false;
+$("#seal").onclick=()=>{if(opened)return;opened=true;au.muted=true;au.play().catch(()=>{});
+ $("#cover").classList.add("boom");burst();
+ setTimeout(()=>$("#honey").classList.add("show"),1100);
+ /* بعد الكلام الحلو تفتح الصفحة التانية وتشتغل الأغنية */
+ setTimeout(()=>{$("#cover").classList.add("gone");story.classList.add("show");$("#fx").classList.add("on");au.currentTime=0;au.muted=false;if(au.paused)au.play().catch(()=>{})},4300)};
+
+/* عداد الصفحات + ظهور ناعم */
+const pgs=[...story.children];
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");$("#count").textContent=(pgs.indexOf(e.target)+2)+" of 4"}}),{root:story,threshold:.55});
+pgs.forEach(p=>io.observe(p));
+
+/* مشغل الأغنية */
+const pp=$("#pp"),bar=$("#bar"),tm=$("#tm"),snd=$("#snd");
+const fmt=s=>Math.floor(s/60)+":"+String(Math.floor(s%60)).padStart(2,"0");
+const sync=()=>{$(".song").classList.toggle("play",!au.paused);pp.textContent=au.paused?"▶":"❚❚";snd.style.opacity=au.paused?.55:1};
+pp.onclick=snd.onclick=()=>{au.paused?au.play().catch(()=>{}):au.pause()};
+au.onplay=au.onpause=sync;
+au.ontimeupdate=()=>{if(au.duration){bar.value=au.currentTime/au.duration*100;tm.textContent=fmt(au.currentTime)}};
+bar.oninput=()=>{if(au.duration)au.currentTime=bar.value/100*au.duration};sync();
+
+/* قلوب دهبية طايرة */
+$("#fx").innerHTML=Array.from({length:14},()=>{const r=Math.random;return `<i style="left:${(r()*100).toFixed(0)}%;font-size:${(10+r()*14).toFixed(0)}px;animation-duration:${(9+r()*8).toFixed(1)}s;animation-delay:-${(r()*12).toFixed(1)}s;--x:${((r()-.5)*80).toFixed(0)}px">♥</i>`}).join("");
+
+/* تكبير الصور */
+document.querySelectorAll(".ph").forEach(d=>d.onclick=()=>{const im=d.querySelector("img");if(im){$("#lb img").src=im.src;$("#lb").classList.add("on")}});
+$("#lb").onclick=()=>$("#lb").classList.remove("on");
+</script>
+</body>
+</html>
